@@ -1,0 +1,8 @@
+/Data
+
+# 이미지
+*.jpeg
+*.jpg
+*.png
+
+*.pth
