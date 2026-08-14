@@ -1,0 +1,6 @@
+path : C:\Leacture\DL\sassc8_CNN\Data\PeachDataset\YoloDataset\
+train : images\train
+val : images\valid
+
+names:
+  0 : peach
